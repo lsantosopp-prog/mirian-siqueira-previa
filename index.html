@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dra. Mirian Siqueira | Biomédica Esteta em Manaus · Estética Facial e Capilar</title>
+<meta name="description" content="Biomédica esteta em Manaus (CRBM-AM 10815). Gerenciamento de pele, microagulhamento, bioestimulador de colágeno, harmonização e tratamento de queda capilar. Agende sua avaliação.">
+<meta name="keywords" content="biomédica esteta Manaus, estética facial Manaus, microagulhamento Manaus, queda de cabelo Manaus, tratamento capilar Manaus, bioestimulador de colágeno Manaus, harmonização facial Manaus, limpeza de pele Manaus, melasma Manaus">
+<meta name="theme-color" content="#170D09">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://lsantosopp-prog.github.io/mirian-siqueira-previa/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Dra. Mirian Siqueira | Biomédica Esteta">
+<meta property="og:title" content="Dra. Mirian Siqueira | Biomédica Esteta em Manaus">
+<meta property="og:description" content="Cuidando da sua beleza de dentro para fora! Gerenciamento de pele, microagulhamento, bioestimulador de colágeno e tratamento de queda capilar em Manaus.">
+<meta property="og:url" content="https://lsantosopp-prog.github.io/mirian-siqueira-previa/">
+<meta property="og:image" content="https://lsantosopp-prog.github.io/mirian-siqueira-previa/assets/img/brand/og-mirian-siqueira.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dra. Mirian Siqueira de jaleco branco sobre fundo chocolate com luz dourada, ao lado da borboleta da marca e do nome.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/mirian/mirian-hero-1100.webp" imagesrcset="assets/img/mirian/mirian-hero-640.webp 640w, assets/img/mirian/mirian-hero-1100.webp 1100w" imagesizes="(min-width: 900px) 46vw, 88vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/main.css?v=e98406c943">
+<style>
+/* abertura: a borboleta da marca se desenha em traço dourado, um brilho passa por ela e a cortina
+   em degradê terracota se abre revelando o topo (cerca de 1,6 s; versão curta nas visitas seguintes). */
+.pl{--m:min(34vmin,220px);--eo:cubic-bezier(.16,1,.3,1);position:fixed;inset:0;z-index:160;display:grid;place-items:center;pointer-events:none;animation:pl-some .01s 3.4s forwards}
+.pl__cortina{position:absolute;top:0;bottom:0;width:50.4%;overflow:hidden;will-change:transform;transition:transform .9s cubic-bezier(.76,0,.24,1)}
+.pl__cortina--e{left:0;background:radial-gradient(60% 46% at 100% 50%,rgba(194,123,74,.5),rgba(194,123,74,0) 72%),radial-gradient(56% 40% at 30% 10%,rgba(179,157,203,.12),rgba(179,157,203,0) 70%),radial-gradient(70% 60% at 18% 88%,rgba(154,84,52,.36),rgba(154,84,52,0) 70%),linear-gradient(90deg,#130A07 0%,#21120C 34%,#341C13 66%,#5A3220 90%,#7E4528 100%)}
+.pl__cortina--d{right:0;background:radial-gradient(60% 46% at 0% 50%,rgba(194,123,74,.5),rgba(194,123,74,0) 72%),radial-gradient(56% 40% at 70% 90%,rgba(179,157,203,.12),rgba(179,157,203,0) 70%),radial-gradient(70% 60% at 82% 12%,rgba(154,84,52,.32),rgba(154,84,52,0) 70%),linear-gradient(270deg,#130A07 0%,#21120C 34%,#341C13 66%,#5A3220 90%,#7E4528 100%)}
+.pl__cortina::before{content:'';position:absolute;inset:0;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .88 0 0 0 0 .7 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pl__cortina::after{content:'';position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(238,215,170,0),rgba(238,215,170,.8) 28%,#FFF4DA 50%,rgba(238,215,170,.8) 72%,rgba(238,215,170,0));box-shadow:0 0 16px 1px rgba(238,215,170,.5);opacity:0;animation:pl-surge .36s 1s ease forwards}
+.pl__cortina--e::after{right:0}.pl__cortina--d::after{left:0}
+.pl.is-abrindo .pl__cortina--e{transform:translateX(-101%)}
+.pl.is-abrindo .pl__cortina--d{transform:translateX(101%)}
+.pl__nucleo{position:relative;z-index:2;display:grid;justify-items:center}
+.pl__mono{position:relative;width:var(--m);height:auto;overflow:visible}
+.pl__t{stroke-dasharray:1 1.05;stroke-dashoffset:1.02;animation:pl-traco var(--dur) var(--del) cubic-bezier(.55,0,.35,1) forwards}
+.pl__reflexo{transform:translateX(-10px) skewX(-18deg);animation:pl-reflexo .6s .86s cubic-bezier(.45,0,.2,1) forwards}
+.pl__marca{margin:calc(var(--m) * .1) 0 0;display:grid;justify-items:center;gap:14px;white-space:nowrap}
+.pl__nome{font:400 clamp(23px,4.4vmin,36px)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.05em;background:linear-gradient(100deg,#C27B4A 0%,#EED7AA 28%,#FFF6E3 44%,#EED7AA 60%,#D3A766 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;opacity:0;filter:blur(8px);transform:translateY(8px)}
+.pl__assina{display:flex;align-items:center;gap:14px;font:600 clamp(9px,1.55vmin,11px)/1 Manrope,system-ui,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#D3A766;opacity:0;padding-left:.42em}
+.pl__assina::before,.pl__assina::after{content:'';width:clamp(24px,6vmin,44px);height:1px;background:linear-gradient(90deg,rgba(211,167,102,0),#D3A766)}
+.pl__assina::after{background:linear-gradient(270deg,rgba(211,167,102,0),#D3A766)}
+.pl-fonts .pl__nome{animation:pl-foco .9s .4s var(--eo) forwards,pl-luz 1s .86s ease-in-out forwards}
+.pl-fonts .pl__assina{animation:pl-surge .7s .7s ease forwards}
+.pl.is-abrindo .pl__marca{opacity:0;transform:translateY(-8px);filter:blur(6px);transition:opacity .45s ease,transform .6s ease,filter .5s ease}
+.pl-rapido .pl__t{animation-duration:.3s;animation-delay:calc(var(--del) * .35)}
+.pl-rapido .pl__reflexo{animation-delay:.3s;animation-duration:.42s}
+.pl-rapido .pl__cortina::after{animation-delay:.4s}
+.pl-rapido.pl-fonts .pl__nome{animation:pl-foco .55s .1s var(--eo) forwards,pl-luz .7s .38s ease-in-out forwards}
+.pl-rapido.pl-fonts .pl__assina{animation:pl-surge .5s .22s ease forwards}
+@keyframes pl-traco{to{stroke-dashoffset:0}}
+@keyframes pl-reflexo{to{transform:translateX(250px) skewX(-18deg)}}
+@keyframes pl-foco{to{opacity:1;filter:blur(0);transform:none}}
+@keyframes pl-luz{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes pl-surge{to{opacity:1}}
+@keyframes pl-some{to{visibility:hidden;opacity:0}}
+@keyframes pl-esmaece{to{opacity:0}}
+.no-js .pl{display:none}
+.pl-calmo .pl__t{animation:none;stroke-dashoffset:0}
+.pl-calmo .pl__reflexo,.pl-calmo .pl__cortina::after{display:none}
+.pl-calmo .pl__nome,.pl-calmo .pl__assina{animation:none!important;opacity:1;filter:none;transform:none}
+.pl-calmo .pl{animation:pl-esmaece .45s .5s forwards}
+.pl-calmo .pl__cortina{transition:none}
+</style>
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.className = d.className.replace('no-js', 'js');
+    var calmo = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try { if (sessionStorage.getItem('ms-intro')) d.classList.add('pl-rapido'); } catch (e) {}
+    d.classList.add('pl-on');
+    if (calmo) d.classList.add('pl-calmo');
+    // o nome da abertura só entra quando as fontes estão prontas (sem troca de fonte no meio da animação)
+    var marca = function () { d.classList.add('pl-fonts'); };
+    if (document.fonts && document.fonts.load) {
+      Promise.all([document.fonts.load('400 30px "Cormorant Garamond"'), document.fonts.load('600 11px Manrope')]).then(marca, marca);
+      setTimeout(marca, 800);
+    } else marca();
+  })();
+</script>
+<script type="application/ld+json" id="ld-json">{"@context":"https://schema.org","@type":["HealthAndBeautyBusiness","MedicalBusiness"],"@id":"https://lsantosopp-prog.github.io/mirian-siqueira-previa/#negocio","name":"Dra. Mirian Siqueira | Biomédica Esteta","description":"Biomédica esteta em Manaus (CRBM-AM 10815): gerenciamento de pele, microagulhamento facial e corporal, drug delivery, limpeza de pele, tratamento de melasma e acne, bioestimulador de colágeno, toxina botulínica, harmonização facial, fios de PDO e tratamento de queda capilar.","url":"https://lsantosopp-prog.github.io/mirian-siqueira-previa/","image":"https://lsantosopp-prog.github.io/mirian-siqueira-previa/assets/img/brand/og-mirian-siqueira.jpg","logo":"https://lsantosopp-prog.github.io/mirian-siqueira-previa/assets/img/brand/icone-512.png","telephone":"+55 92 98430-9088","address":{"@type":"PostalAddress","streetAddress":"Av. Getúlio Vargas, 188, Sala 101","addressLocality":"Manaus","addressRegion":"AM","addressCountry":"BR"},"areaServed":{"@type":"City","name":"Manaus"},"sameAs":["https://www.instagram.com/miriansiqueira_biomedica"],"founder":{"@type":"Person","name":"Mirian Siqueira","honorificPrefix":"Dra.","jobTitle":"Biomédica Esteta","alumniOf":{"@type":"EducationalOrganization","name":"IPOG Manaus"},"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Registro profissional","name":"CRBM-AM 10815"}},"potentialAction":{"@type":"ReserveAction","name":"Agendar avaliação","target":"https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Procedimentos","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Consulta e diagnóstico estético facial","description":"O primeiro passo de tudo: entender a sua pele, os seus objetivos e montar um plano personalizado."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gerenciamento de pele","description":"Um plano contínuo e estratégico para a sua pele ao longo do ano, e não só quando aparece um problema."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Microagulhamento facial","description":"Microperfurações controladas que estimulam colágeno e elastina para renovar a pele."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Drug delivery","description":"Os microcanais aumentam a absorção dos ativos e potencializam o tratamento."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Limpeza de pele","description":"Remove impurezas, desobstrui os poros e controla a oleosidade. A base de toda pele saudável."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tratamento de melasma e acne","description":"Protocolos individualizados para controlar a pigmentação, a acne e evitar que voltem."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Bioestimulador de colágeno","description":"Firmeza e qualidade da pele com resultados progressivos e naturais."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Toxina botulínica (Botox)","description":"Suaviza as linhas de expressão, com aplicação planejada para manter a naturalidade."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Harmonização facial, preenchimentos e lábios","description":"Equilíbrio e realce dos traços, sempre a partir das proporções do seu rosto."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Fios de PDO (sustentação)","description":"Fios absorvíveis que dão suporte à pele e estimulam colágeno."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Enzimas","description":"Aplicação de enzimas com indicação definida em avaliação."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Tratamento capilar (queda e alopecia)","description":"Para queda, afinamento e falhas, em homens e mulheres."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Microagulhamento corporal","description":"Estrias, flacidez, celulite e textura em pescoço, colo, mãos, abdômen, glúteos e coxas."}}]}}</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- sprite: borboleta da marca (traço contínuo: cabeça, duas asas e o corpo em amêndoa) e ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ms-ouro" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180"><stop offset="0" stop-color="#EED7AA"/><stop offset=".34" stop-color="#D3A766"/><stop offset=".55" stop-color="#F6E6C6"/><stop offset=".76" stop-color="#C27B4A"/><stop offset="1" stop-color="#9A5434"/></linearGradient>
+    <linearGradient id="ms-ouro-claro" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180"><stop offset="0" stop-color="#F6E6C6"/><stop offset=".4" stop-color="#EED7AA"/><stop offset=".6" stop-color="#FFF4DC"/><stop offset=".82" stop-color="#DDB77A"/><stop offset="1" stop-color="#D3A766"/></linearGradient>
+    <path id="ms-asa" pathLength="1" d="M100 90 C93 60 68 33 20 24 C22 52 34 86 84 100 C62 104 54 136 63 158 C76 152 88 140 95 126"/>
+    <path id="ms-corpo" pathLength="1" d="M100 82 C86 112 88 148 100 178 C112 148 114 112 100 82"/>
+    <path id="ms-miolo" pathLength="1" d="M100 108 C94 126 94 146 100 164 C106 146 106 126 100 108"/>
+    <path id="ms-cabeca" pathLength="1" d="M100 42.4 A3.6 3.6 0 1 1 99.99 42.4"/>
+    <symbol id="ms-borboleta" viewBox="0 0 200 200">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:var(--ms-traco,3.4)">
+        <use href="#ms-asa"/><use href="#ms-asa" transform="matrix(-1 0 0 1 200 0)"/><use href="#ms-corpo"/><use href="#ms-miolo"/>
+        <use href="#ms-cabeca" style="stroke-width:calc(var(--ms-traco,3.4) * 2.1)"/>
+      </g>
+    </symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.3 20.7l4.4-1.1A8.8 8.8 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.1 8.3c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.3 1.7 2.3 2.2.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.3.4 0 .6-.3 1.4-1.1 1.7-.8.3-1.9.3-3.7-.6-1.9-1-3.4-2.9-3.8-3.8-.5-1.2-.4-2.3.1-2.9Z" fill="currentColor"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 6.2v11.6c0 .6.7 1 1.2.6l8.6-5.8c.5-.3.5-1 0-1.3L9.7 5.6c-.5-.4-1.2 0-1.2.6Z" fill="currentColor"/></symbol>
+    <symbol id="i-ampliar" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- palco de luz (WebGL2). Sem suporte, as seções usam os degradês em CSS. -->
+<canvas id="atmo" class="atmo" aria-hidden="true"></canvas>
+
+<div class="pl" id="pl" aria-hidden="true">
+  <div class="pl__cortina pl__cortina--e"></div>
+  <div class="pl__cortina pl__cortina--d"></div>
+  <div class="pl__nucleo">
+    <svg class="pl__mono" viewBox="0 0 200 200">
+      <defs>
+        <linearGradient id="pl-ouro" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180"><stop offset="0" stop-color="#EED7AA"/><stop offset=".34" stop-color="#D3A766"/><stop offset=".55" stop-color="#F6E6C6"/><stop offset=".76" stop-color="#C27B4A"/><stop offset="1" stop-color="#9A5434"/></linearGradient>
+        <linearGradient id="pl-faixa" x1="0" x2="1"><stop offset="0" stop-color="#FFF8E8" stop-opacity="0"/><stop offset=".5" stop-color="#FFF8E8" stop-opacity=".95"/><stop offset="1" stop-color="#FFF8E8" stop-opacity="0"/></linearGradient>
+        <mask id="pl-mascara" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240">
+          <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><use href="#ms-asa"/><use href="#ms-asa" transform="matrix(-1 0 0 1 200 0)"/><use href="#ms-corpo"/><use href="#ms-miolo"/><use href="#ms-cabeca" stroke-width="9"/></g>
+        </mask>
+        <filter id="pl-halo" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <g fill="none" stroke="url(#pl-ouro)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#pl-halo)">
+        <use class="pl__t" style="--del:.08s;--dur:.7s" href="#ms-asa"/>
+        <use class="pl__t" style="--del:.08s;--dur:.7s" href="#ms-asa" transform="matrix(-1 0 0 1 200 0)"/>
+        <use class="pl__t" style="--del:.42s;--dur:.5s" href="#ms-corpo"/>
+        <use class="pl__t" style="--del:.6s;--dur:.36s" href="#ms-miolo"/>
+        <use class="pl__t" style="--del:.78s;--dur:.2s" href="#ms-cabeca" stroke-width="6.8"/>
+      </g>
+      <g mask="url(#pl-mascara)"><rect class="pl__reflexo" x="-60" y="-20" width="60" height="240" fill="url(#pl-faixa)"/></g>
+    </svg>
+    <p class="pl__marca"><span class="pl__nome">Dra. Mirian Siqueira</span><span class="pl__assina">Biomédica Esteta</span></p>
+  </div>
+</div>
+<script>window.MS_PL0 = performance.now();</script>
+
+<header class="nav" id="nav">
+  <a class="nav__marca" href="#inicio" aria-label="Dra. Mirian Siqueira, Biomédica Esteta, voltar ao início">
+    <svg class="nav__mono" aria-hidden="true"><use href="#ms-borboleta"/></svg>
+    <span class="nav__nome" aria-hidden="true"><span class="nav__n1">Mirian Siqueira</span><span class="nav__n2">Biomédica Esteta</span></span>
+  </a>
+  <nav class="nav__links" aria-label="Seções">
+    <a href="#sobre">Sobre</a>
+    <a href="#procedimentos">Procedimentos</a>
+    <a href="#capilar">Capilar</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#duvidas">Dúvidas</a>
+    <i class="nav__fio" aria-hidden="true"></i>
+  </nav>
+  <a class="btn btn--luz btn--sm nav__cta" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><span class="btn__t" data-t="Agendar avaliação">Agendar avaliação</span></a>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="nav__menu-t">Menu</span><span class="nav__menu-i" aria-hidden="true"><i></i><i></i></span></button>
+  <span class="nav__progresso" aria-hidden="true"><i></i></span>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__links" aria-label="Menu">
+    <a href="#sobre"><span>Sobre</span></a>
+    <a href="#procedimentos"><span>Procedimentos</span></a>
+    <a href="#capilar"><span>Queda capilar</span></a>
+    <a href="#resultados"><span>Resultados</span></a>
+    <a href="#conteudo-video"><span>Aprenda com a Dra.</span></a>
+    <a href="#duvidas"><span>Dúvidas</span></a>
+    <a href="#localizacao"><span>Onde atendo</span></a>
+  </nav>
+  <div class="menu__pe">
+    <a class="btn btn--luz" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg><span class="btn__t" data-t="Agendar avaliação">Agendar avaliação</span></a>
+    <a class="menu__ig" href="https://www.instagram.com/miriansiqueira_biomedica" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@miriansiqueira_biomedica</a>
+  </div>
+</div>
+
+<main id="conteudo">
+
+  <!-- ============================== TOPO -->
+  <section class="hero tom-escuro" id="inicio" data-atmo="ouro" aria-labelledby="hero-nome">
+    <div class="aura" aria-hidden="true"><i class="aura__a"></i><i class="aura__b"></i><i class="aura__c"></i><i class="aura__d"></i></div>
+    <h1 class="hero__nome" id="hero-nome">
+      <span class="sr-only">Dra. Mirian Siqueira, biomédica esteta em Manaus</span>
+      <span class="hero__mast" aria-hidden="true"><span class="hero__l1"><span class="hero__dra">Dra.</span>Mirian</span> <span class="hero__l2">Siqueira</span></span>
+    </h1>
+    <figure class="hero__foto">
+      <span class="hero__sombra"><img src="assets/img/mirian/mirian-hero-1100.webp" srcset="assets/img/mirian/mirian-hero-640.webp 640w, assets/img/mirian/mirian-hero-1100.webp 1100w" sizes="(min-width: 900px) 46vw, 88vw" width="1100" height="1374" alt="Dra. Mirian Siqueira de jaleco branco com o nome e o símbolo da Biomedicina bordados, cabelos cacheados soltos, olhando para a câmera." fetchpriority="high" decoding="async"></span>
+    </figure>
+    <p class="hero__script" aria-hidden="true">de dentro para fora</p>
+    <div class="hero__painel">
+      <p class="hero__id">Biomédica Esteta · CRBM-AM&nbsp;10815</p>
+      <p class="hero__linha">Cuidando da sua beleza de dentro para fora!</p>
+      <p class="hero__sub">Estética preventiva e conservadora em Manaus, com avaliação individualizada e um plano feito para você.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--luz" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><span class="btn__t" data-t="Agendar avaliação">Agendar avaliação</span></a>
+        <a class="btn btn--vidro" href="#procedimentos"><span class="btn__t" data-t="Ver procedimentos">Ver procedimentos</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SOBRE (revelação de foco) -->
+  <section class="sobre tom-escuro" id="sobre" data-atmo="chocolate" aria-labelledby="sobre-titulo">
+    <figure class="sobre__foto" data-foco>
+      <span class="sobre__quadro">
+        <img class="sobre__nitida" src="assets/img/mirian/mirian-especialista-1000.webp" srcset="assets/img/mirian/mirian-especialista-560.webp 560w, assets/img/mirian/mirian-especialista-1000.webp 1000w" sizes="(min-width: 900px) 42vw, 88vw" width="1000" height="1286" loading="lazy" decoding="async" alt="Dra. Mirian Siqueira de macacão preto, sorrindo e erguendo uma taça diante do painel do IPOG no dia da formatura da pós-graduação.">
+        <img class="sobre__desfoque" src="assets/img/mirian/mirian-especialista-desfoque.webp" width="320" height="411" loading="lazy" decoding="async" alt="" aria-hidden="true">
+        <span class="sobre__luz" aria-hidden="true"></span>
+      </span>
+    </figure>
+    <div class="sobre__texto">
+      <p class="rotulo">Sobre a Dra. Mirian</p>
+      <h2 class="titulo t-ouro" id="sobre-titulo" data-revela="foco">Agora sim, especialista.</h2>
+      <p class="sobre__lead">Sou Mirian Siqueira, biomédica esteta. Meu trabalho é cuidar da sua beleza de dentro para fora, explicando o porquê de cada escolha.</p>
+      <p>Concluí a pós-graduação em Saúde Estética e Estética Avançada no IPOG Manaus e encerrei mais um ciclo de aprendizado com uma certeza: sempre vale a pena investir nos nossos sonhos. Sigo estudando para continuar evoluindo, porque o meu compromisso é servir com excelência e cuidar com amor.</p>
+      <p>Acredito numa estética preventiva e conservadora, em que cada tratamento nasce de uma avaliação individualizada. Cuidar de si não é futilidade.</p>
+      <blockquote class="sobre__frase"><p>Tendências passam. Técnicas mudam. Mas o estudo, a prática e a atualização constante geram resultados, segurança e confiança.</p></blockquote>
+      <p class="sobre__assina" aria-hidden="true">Mirian Siqueira</p>
+      <ul class="sobre__fatos">
+        <li>Biomédica Esteta</li>
+        <li>Pós-graduada em Saúde Estética e Estética Avançada (IPOG Manaus)</li>
+        <li>Estética preventiva e conservadora</li>
+        <li data-registro hidden></li>
+      </ul>
+    </div>
+    <ul class="traj" aria-label="Trajetória: deslize para ver as três fotos" tabindex="0">
+      <li class="traj__item" data-revela="sobe"><span class="traj__foto"><img src="assets/img/mirian/traj-laboratorio-700.webp" width="700" height="875" loading="lazy" decoding="async" alt="Mirian de jaleco, touca, óculos e máscara manipulando tubos de ensaio no laboratório."></span><span class="traj__leg">A base: a ciência da Biomedicina</span></li>
+      <li class="traj__item" data-revela="sobe"><span class="traj__foto"><img src="assets/img/mirian/traj-pratica-700.webp" width="700" height="875" loading="lazy" decoding="async" alt="Mirian de jaleco e luvas aplicando um peeling no rosto de uma paciente deitada."></span><span class="traj__leg">A prática: cada módulo, uma nova técnica</span></li>
+      <li class="traj__item" data-revela="sobe"><span class="traj__foto"><img src="assets/img/mirian/traj-turma-700.webp" width="700" height="875" loading="lazy" decoding="async" alt="Turma da pós-graduação do IPOG reunida em frente ao instituto no dia da formatura, com a Mirian entre os colegas."></span><span class="traj__leg">A conquista: especialista pelo IPOG</span></li>
+    </ul>
+  </section>
+
+  <!-- ============================== VALORES (faixa em movimento) -->
+  <div class="valores" aria-label="Valores: conhecimento, ética, propósito, responsabilidade, empatia e respeito" role="img">
+    <div class="valores__trilho" aria-hidden="true">
+      <span>Conhecimento</span><i></i><span>Ética</span><i></i><span>Propósito</span><i></i><span>Responsabilidade</span><i></i><span>Empatia</span><i></i><span>Respeito</span><i></i>
+      <span>Conhecimento</span><i></i><span>Ética</span><i></i><span>Propósito</span><i></i><span>Responsabilidade</span><i></i><span>Empatia</span><i></i><span>Respeito</span><i></i>
+    </div>
+  </div>
+
+  <!-- ============================== DIFERENCIAL -->
+  <section class="dif tom-escuro" id="diferenciais" data-atmo="espresso" aria-labelledby="dif-titulo">
+    <header class="dif__intro">
+      <p class="rotulo">Diferencial</p>
+      <h2 class="titulo t-ouro" id="dif-titulo" data-revela="varre">Aqui não existe protocolo padrão. Existe planejamento personalizado.</h2>
+      <p class="cab__sub">Avaliação, plano e acompanhamento: o caminho de cada paciente, do primeiro encontro aos retornos.</p>
+    </header>
+    <ol class="dif__lista" data-dif>
+      <li class="dif__card vidro" data-revela="sobe"><span class="dif__num">01</span><span class="dif__glifo" data-glifo="avaliacao"></span><h3>Avaliação</h3><p>Resultado de verdade começa com avaliação bem feita. Ouço o que você deseja e analiso a sua pele antes de qualquer indicação.</p></li>
+      <li class="dif__card vidro" data-revela="sobe"><span class="dif__num">02</span><span class="dif__glifo" data-glifo="plano"></span><h3>Plano</h3><p>Um protocolo pensado para você, com o porquê de cada etapa explicado. A técnica é uma ferramenta; o tratamento é o plano.</p></li>
+      <li class="dif__card vidro" data-revela="sobe"><span class="dif__num">03</span><span class="dif__glifo" data-glifo="acompanhar"></span><h3>Acompanhamento</h3><p>Gerenciar a pele é cuidar hoje pensando na pele que você quer ter amanhã. Os retornos ajustam o plano conforme a sua evolução.</p></li>
+      <li class="dif__card vidro" data-revela="sobe"><span class="dif__num">04</span><span class="dif__glifo" data-glifo="prevenir"></span><h3>Estética preventiva</h3><p>Você não escolhe parar o tempo, mas pode escolher como sua pele vai atravessá-lo. Conservadora, sem exageros.</p></li>
+      <li class="dif__card vidro" data-revela="sobe"><span class="dif__num">05</span><span class="dif__glifo" data-glifo="estudo"></span><h3>Atualização constante</h3><p>Pós-graduação em Saúde Estética e Estética Avançada pelo IPOG e estudo contínuo: segurança para você e para o seu resultado.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============================== O QUE A SUA PELE ESTÁ PEDINDO -->
+  <section class="desejos tom-escuro" id="desejos" data-atmo="bronze" aria-labelledby="desejos-titulo">
+    <header class="cab">
+      <p class="rotulo">Para você</p>
+      <h2 class="titulo t-ouro" id="desejos-titulo" data-revela="varre">O que a sua pele está pedindo?</h2>
+      <p class="cab__sub">Escolha o que combina com o seu momento. A indicação certa nasce da avaliação.</p>
+    </header>
+    <div class="desejos__wrap" data-desejos><!-- preenchido por app.js a partir de MS_DESEJOS --></div>
+  </section>
+
+  <!-- ============================== DRUG DELIVERY (seringa e gota) -->
+  <section class="precisao tom-escuro" id="precisao" data-atmo="precisao" aria-labelledby="precisao-titulo">
+    <div class="precisao__palco">
+      <div class="precisao__texto">
+        <p class="rotulo">Drug delivery</p>
+        <h2 class="precisao__titulo t-ouro" id="precisao-titulo">O ativo certo, no lugar certo.</h2>
+        <p>Os microcanais abertos pelo microagulhamento levam os ativos às camadas mais profundas da pele e do couro cabeludo.</p>
+        <p class="precisao__nota">A técnica é o microagulhamento. O tratamento é o protocolo pensado para cada paciente.</p>
+      </div>
+      <div class="seringa" aria-hidden="true">
+        <svg class="seringa__svg" viewBox="0 0 140 600">
+          <defs>
+            <linearGradient id="sr-metal" x1="0" x2="1"><stop offset="0" stop-color="#84482C"/><stop offset=".35" stop-color="#EED7AA"/><stop offset=".55" stop-color="#FFF4DC"/><stop offset=".75" stop-color="#D3A766"/><stop offset="1" stop-color="#73402A"/></linearGradient>
+            <linearGradient id="sr-vidro" x1="0" x2="1"><stop offset="0" stop-color="#FFF6E6" stop-opacity=".5"/><stop offset=".18" stop-color="#FFF6E6" stop-opacity=".1"/><stop offset=".62" stop-color="#FFF6E6" stop-opacity=".04"/><stop offset=".86" stop-color="#F6E6C6" stop-opacity=".2"/><stop offset="1" stop-color="#FFF6E6" stop-opacity=".42"/></linearGradient>
+            <linearGradient id="sr-serum" x1="0" x2="1"><stop offset="0" stop-color="#D3A766" stop-opacity=".74"/><stop offset=".4" stop-color="#F6E6C6" stop-opacity=".58"/><stop offset=".7" stop-color="#DDB77A" stop-opacity=".66"/><stop offset="1" stop-color="#A8673C" stop-opacity=".8"/></linearGradient>
+            <linearGradient id="sr-agulha" x1="0" x2="1"><stop offset="0" stop-color="#BDA58D"/><stop offset=".5" stop-color="#FFF8EC"/><stop offset="1" stop-color="#937B66"/></linearGradient>
+            <linearGradient id="sr-rolha" x1="0" x2="1"><stop offset="0" stop-color="#42261A"/><stop offset=".5" stop-color="#73402A"/><stop offset="1" stop-color="#2F1A11"/></linearGradient>
+            <clipPath id="sr-tubo"><rect x="42" y="150" width="56" height="300" rx="12"/></clipPath>
+          </defs>
+          <g class="seringa__embolo">
+            <rect x="22" y="40" width="96" height="12" rx="6" fill="url(#sr-metal)"/>
+            <rect x="64" y="52" width="12" height="160" rx="3" fill="url(#sr-metal)" opacity=".92"/>
+            <rect x="46" y="200" width="48" height="20" rx="6" fill="url(#sr-rolha)"/>
+            <path d="M47 207h46M47 213h46" stroke="#D3A766" stroke-opacity=".45" stroke-width="1"/>
+          </g>
+          <g clip-path="url(#sr-tubo)">
+            <rect class="seringa__serum" x="42" y="220" width="56" height="230" fill="url(#sr-serum)"/>
+            <rect class="seringa__menisco" x="44" y="220" width="52" height="5" rx="2.5" fill="#FFF4DC" opacity=".55"/>
+          </g>
+          <rect x="42" y="150" width="56" height="300" rx="12" fill="url(#sr-vidro)" stroke="#F6E6C6" stroke-opacity=".6" stroke-width="1.2"/>
+          <rect x="49" y="162" width="5" height="270" rx="2.5" fill="#FFFFFF" opacity=".32"/>
+          <g class="seringa__marcas" stroke="#EED7AA" stroke-width="1.2" stroke-linecap="round">
+            <path d="M84 250h10"/><path d="M88 280h6"/><path d="M84 310h10"/><path d="M88 340h6"/><path d="M84 370h10"/><path d="M88 400h6"/><path d="M84 430h10"/>
+          </g>
+          <text class="seringa__ml" x="100" y="253" fill="#EED7AA" font-size="9" font-family="Manrope, sans-serif" font-weight="600" letter-spacing="1">ativo</text>
+          <path d="M14 142c0-6 6-10 14-10h84c8 0 14 4 14 10s-6 10-14 10H28c-8 0-14-4-14-10Z" fill="url(#sr-metal)"/>
+          <path d="M52 450h36l-8 22H60Z" fill="url(#sr-vidro)" stroke="#F6E6C6" stroke-opacity=".55"/>
+          <rect x="60" y="472" width="20" height="26" rx="4" fill="url(#sr-metal)"/>
+          <path d="M68.6 498h2.8V556l-1.4 6-1.4-6Z" fill="url(#sr-agulha)"/>
+          <path class="seringa__gota" d="M70 560c5 7 8 12 8 16a8 8 0 0 1-16 0c0-4 3-9 8-16Z" fill="#EBC78C" fill-opacity=".9"/>
+        </svg>
+      </div>
+      <span class="gota-mestra" aria-hidden="true">
+        <svg viewBox="0 0 40 54"><defs><radialGradient id="gm-g" cx=".38" cy=".62" r=".7"><stop offset="0" stop-color="#FFF6E3"/><stop offset=".35" stop-color="#F3D9A4" stop-opacity=".92"/><stop offset="1" stop-color="#A8673C" stop-opacity=".88"/></radialGradient></defs><path d="M20 2C28 16 36 26 36 36a16 16 0 0 1-32 0C4 26 12 16 20 2Z" fill="url(#gm-g)"/><ellipse cx="13.5" cy="33" rx="3.2" ry="5.5" fill="#FFFFFF" opacity=".75" transform="rotate(-18 13.5 33)"/></svg>
+      </span>
+    </div>
+  </section>
+
+  <!-- ============================== PROCEDIMENTOS -->
+  <section class="trat tom-escuro" id="procedimentos" data-atmo="marrom" aria-labelledby="trat-titulo">
+    <header class="cab cab--xl">
+      <h2 class="titulo titulo--xl t-ouro" id="trat-titulo" data-pouso>Procedimentos</h2>
+      <p class="cab__sub">Informações gerais sobre cada técnica. A indicação, o número de sessões e as etapas são definidos na avaliação. Resultados individuais variam conforme as características de cada pele.</p>
+    </header>
+    <div class="trat__abas" role="tablist" aria-label="Categorias de procedimento">
+      <button role="tab" id="tab-pele" aria-controls="painel-trat" aria-selected="true" data-cat="pele">Pele</button>
+      <button role="tab" id="tab-rejuvenescer" aria-controls="painel-trat" aria-selected="false" data-cat="rejuvenescer" tabindex="-1">Rejuvenescer</button>
+      <button role="tab" id="tab-capilar" aria-controls="painel-trat" aria-selected="false" data-cat="capilar" tabindex="-1">Capilar e corpo</button>
+      <i class="trat__fio" aria-hidden="true"></i>
+    </div>
+    <div class="trat__painel" id="painel-trat" role="tabpanel" aria-labelledby="tab-pele" data-catalogo><!-- preenchido por app.js --></div>
+    <noscript>
+      <ul class="trat__noscript"><li>Consulta e diagnóstico estético facial</li><li>Gerenciamento de pele</li><li>Microagulhamento facial</li><li>Drug delivery</li><li>Limpeza de pele</li><li>Tratamento de melasma e acne</li><li>Bioestimulador de colágeno</li><li>Toxina botulínica (Botox)</li><li>Harmonização facial, preenchimentos e lábios</li><li>Fios de PDO (sustentação)</li><li>Enzimas</li><li>Tratamento capilar (queda e alopecia)</li><li>Microagulhamento corporal</li></ul>
+    </noscript>
+    <div class="trat__fim">
+      <p>Pele bonita não é sorte, é tratamento!</p>
+      <a class="btn btn--luz" data-wa="pele" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20tratamentos%20para%20a%20pele." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg><span class="btn__t" data-t="Falar sobre a minha pele">Falar sobre a minha pele</span></a>
+    </div>
+  </section>
+
+  <!-- ============================== DESTAQUE CAPILAR -->
+  <section class="capilar tom-escuro" id="capilar" data-atmo="capilar" aria-labelledby="capilar-titulo">
+    <div class="capilar__topo">
+      <p class="rotulo">Queda capilar</p>
+      <h2 class="capilar__titulo t-ouro" id="capilar-titulo" data-revela="foco">Seu cabelo não cai por acaso. <em>Ele dá sinais antes.</em></h2>
+      <p class="cab__sub">Queda, afinamento e falhas têm causa, e é ela que orienta o protocolo. O tratamento é para homens e mulheres.</p>
+    </div>
+    <div class="capilar__grade">
+      <div class="capilar__sinais vidro">
+        <p class="capilar__sub-t">Sinais que merecem atenção</p>
+        <ul>
+          <li>Mais fios no travesseiro, no banho e na escova</li>
+          <li>Fios mais finos e sem volume</li>
+          <li>Falhas ou couro cabeludo mais aparente</li>
+          <li>Oleosidade, coceira ou inflamação no couro cabeludo</li>
+        </ul>
+      </div>
+      <ol class="capilar__passos">
+        <li class="capilar__passo" data-revela="sobe"><span class="capilar__glifo" data-glifo="avaliacao"></span><div><h3>Diagnóstico</h3><p>Entender por que o seu cabelo está caindo antes de escolher o tratamento.</p></div></li>
+        <li class="capilar__passo" data-revela="sobe"><span class="capilar__glifo" data-glifo="micro"></span><div><h3>Microagulhamento capilar</h3><p>Estimula a circulação e o bulbo, favorecendo o nascimento de novos fios.</p></div></li>
+        <li class="capilar__passo" data-revela="sobe"><span class="capilar__glifo" data-glifo="drug"></span><div><h3>Drug delivery</h3><p>Vitaminas e fatores de crescimento levados direto ao couro cabeludo.</p></div></li>
+        <li class="capilar__passo" data-revela="sobe"><span class="capilar__glifo" data-glifo="capilar"></span><div><h3>Fios mais fortes</h3><p>Terapias que fortalecem o bulbo e controlam a inflamação. Os resultados costumam aparecer a partir da segunda sessão.</p></div></li>
+      </ol>
+    </div>
+    <div class="capilar__fim">
+      <a class="btn btn--luz" data-wa="capilar" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20quero%20uma%20avalia%C3%A7%C3%A3o%20para%20queda%20de%20cabelo." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg><span class="btn__t" data-t="Avaliar a minha queda">Avaliar a minha queda</span></a>
+      <a class="btn btn--vidro" href="#resultados"><span class="btn__t" data-t="Ver resultados">Ver resultados</span></a>
+    </div>
+  </section>
+
+  <!-- ============================== RESULTADOS REAIS (antes e depois) -->
+  <section class="res tom-escuro" id="resultados" data-atmo="noite" aria-labelledby="res-titulo">
+    <header class="cab cab--xl">
+      <h2 class="titulo titulo--xl t-ouro" id="res-titulo" data-revela="foco">Resultados</h2>
+      <p class="cab__sub">Pacientes reais do tratamento capilar. Toque na foto para ampliar.</p>
+    </header>
+    <div class="res__grade" data-res>
+      <figure class="caso" data-revela="sobe">
+        <button class="caso__midia" type="button" data-zoom="assets/resultados/capilar-2-sessoes.webp" data-zoom-t="Capilar: 2 sessões" aria-label="Ampliar o antes e depois: tratamento capilar, 2 sessões">
+          <img src="assets/resultados/capilar-2-sessoes.webp" width="742" height="526" loading="lazy" decoding="async" alt="Antes e depois do topo da cabeça de um paciente: à esquerda, a coroa rarefeita com o couro cabeludo aparente; à direita, depois de duas sessões, fios mais densos cobrindo a região.">
+          <span class="caso__tag caso__tag--a">Antes</span><span class="caso__tag caso__tag--b">Depois</span>
+          <span class="caso__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span>
+        </button>
+        <figcaption><span class="caso__proc">Microagulhamento capilar</span><span class="caso__titulo">2 sessões</span><span class="caso__leg">Novos fios, fios mais grossos, sem queda e sem dermatite.</span></figcaption>
+      </figure>
+      <figure class="caso" data-revela="sobe">
+        <button class="caso__midia" type="button" data-zoom="assets/resultados/capilar-afinamento.webp" data-zoom-t="Capilar: queda e afinamento" aria-label="Ampliar o antes e depois: queda e afinamento">
+          <img src="assets/resultados/capilar-afinamento.webp" width="681" height="630" loading="lazy" decoding="async" alt="Antes e depois do topo da cabeça de uma paciente de cabelos castanhos: à esquerda, a risca larga com o couro cabeludo aparente; à direita, a mesma região com mais fios e mais volume.">
+          <span class="caso__tag caso__tag--a">Antes</span><span class="caso__tag caso__tag--b">Depois</span>
+          <span class="caso__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span>
+        </button>
+        <figcaption><span class="caso__proc">Microagulhamento capilar</span><span class="caso__titulo">Queda e afinamento</span><span class="caso__leg">Mais densidade na risca e no topo da cabeça.</span></figcaption>
+      </figure>
+      <figure class="caso caso--vertical" data-revela="sobe">
+        <button class="caso__midia" type="button" data-zoom="assets/resultados/capilar-2-meses.webp" data-zoom-t="Capilar: 2 meses de tratamento" aria-label="Ampliar o antes e depois: 2 meses de tratamento">
+          <img src="assets/resultados/capilar-2-meses.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Antes e depois em quatro fotos de um paciente: em cima, a coroa e a frente com falhas; embaixo, depois de dois meses, a cabeça coberta de fios.">
+          <span class="caso__tag caso__tag--a">Antes</span><span class="caso__tag caso__tag--b">Depois</span>
+          <span class="caso__zoom" aria-hidden="true"><svg><use href="#i-ampliar"/></svg></span>
+        </button>
+        <figcaption><span class="caso__proc">Protocolo capilar</span><span class="caso__titulo">2 meses de tratamento</span><span class="caso__leg">5 aplicações do protocolo.</span></figcaption>
+      </figure>
+    </div>
+    <div class="res__pe">
+      <p class="res__aviso">Resultados reais de pacientes da Dra. Mirian. Resultados individuais variam conforme as características de cada pessoa e a causa da queda.</p>
+      <a class="btn btn--luz" data-wa="capilar" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20quero%20uma%20avalia%C3%A7%C3%A3o%20para%20queda%20de%20cabelo." target="_blank" rel="noopener"><span class="btn__t" data-t="Quero a minha avaliação">Quero a minha avaliação</span></a>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS: inserir prints reais da cliente -->
+
+  <!-- ============================== APRENDA COM A DRA. (vídeos explicativos) -->
+  <section class="aula tom-escuro" id="conteudo-video" data-atmo="conteudo" aria-labelledby="aula-titulo">
+    <header class="cab cab--lado">
+      <div>
+        <p class="rotulo">Conteúdo</p>
+        <h2 class="titulo t-ouro" id="aula-titulo" data-revela="varre">Aprenda com a Dra. Mirian</h2>
+      </div>
+      <p class="cab__sub">Ela gosta de explicar o porquê de cada tratamento. Aperte o play: os vídeos abrem aqui mesmo, com som.</p>
+    </header>
+    <ul class="aula__lista" data-aulas>
+      <li><button class="aula__card" type="button" data-video="DcTckz5iPdc" data-video-t="Microagulhamento é técnica, não tratamento"><span class="aula__capa"><img src="assets/img/aulas/DcTckz5iPdc.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">2 min</span></span><span class="aula__t">Microagulhamento é técnica, não tratamento</span></button></li>
+      <li><button class="aula__card" type="button" data-video="DcyphRVCe5Y" data-video-t="O que é gerenciamento de pele"><span class="aula__capa"><img src="assets/img/aulas/DcyphRVCe5Y.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">1 min 44 s</span></span><span class="aula__t">O que é gerenciamento de pele</span></button></li>
+      <li><button class="aula__card" type="button" data-video="DdKAqIEqmzE" data-video-t="Bioestimulador de colágeno"><span class="aula__capa"><img src="assets/img/aulas/DdKAqIEqmzE.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">1 min 25 s</span></span><span class="aula__t">Bioestimulador de colágeno</span></button></li>
+      <li><button class="aula__card" type="button" data-video="Da-8HLECDQZ" data-video-t="Queda de cabelo"><span class="aula__capa"><img src="assets/img/aulas/Da-8HLECDQZ.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">54 s</span></span><span class="aula__t">Queda de cabelo: os sinais</span></button></li>
+      <li><button class="aula__card" type="button" data-video="Dbv8Ff1KlYS" data-video-t="Seu melasma melhora e depois volta?"><span class="aula__capa"><img src="assets/img/aulas/Dbv8Ff1KlYS.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">1 min 36 s</span></span><span class="aula__t">Seu melasma melhora e depois volta?</span></button></li>
+      <li><button class="aula__card" type="button" data-video="DZxS8NBCL7q" data-video-t="Emagreci e o meu rosto mudou"><span class="aula__capa"><img src="assets/img/aulas/DZxS8NBCL7q.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">1 min 47 s</span></span><span class="aula__t">Emagreci e o meu rosto mudou</span></button></li>
+      <li><button class="aula__card" type="button" data-video="DW42zfrAmPD" data-video-t="Microagulhamento para alopecias"><span class="aula__capa"><img src="assets/img/aulas/DW42zfrAmPD.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">45 s</span></span><span class="aula__t">Microagulhamento para alopecias</span></button></li>
+      <li><button class="aula__card" type="button" data-video="DW6he2gguHP" data-video-t="Limpeza de pele, passo a passo"><span class="aula__capa"><img src="assets/img/aulas/DW6he2gguHP.webp" width="480" height="853" loading="lazy" decoding="async" alt=""><span class="aula__play"><svg aria-hidden="true"><use href="#i-play"/></svg></span><span class="aula__dur">2 min 56 s</span></span><span class="aula__t">Limpeza de pele, passo a passo</span></button></li>
+    </ul>
+  </section>
+
+  <!-- ============================== MANIFESTO (vídeos curtos, mudos, em loop) -->
+  <section class="manifesto tom-escuro" id="manifesto" data-atmo="manifesto" aria-labelledby="manifesto-titulo">
+    <div class="manifesto__texto">
+      <h2 class="manifesto__titulo t-ouro" id="manifesto-titulo" data-revela="foco">Cuidar de si não é futilidade.</h2>
+      <p class="manifesto__sub">Você também merece se colocar na sua própria lista de prioridades.</p>
+    </div>
+    <div class="manifesto__videos" data-loops role="region" aria-label="Vídeos curtos: deslize para ver todos" tabindex="0">
+      <figure class="loop"><video muted loop playsinline preload="none" poster="assets/img/aulas/loop-DbBJi34CHcu.webp" data-src="assets/video/loop-DbBJi34CHcu.mp4" aria-label="Vídeo curto, sem som: a Dra. Mirian sentada numa poltrona vermelha, com a frase: não existe vida perfeita, existe você, fazendo o melhor que pode todos os dias."></video></figure>
+      <figure class="loop"><video muted loop playsinline preload="none" poster="assets/img/aulas/loop-DcJGRjaCrWH.webp" data-src="assets/video/loop-DcJGRjaCrWH.mp4" aria-label="Vídeo curto, sem som: a Dra. Mirian de blusa caramelo, com a frase: acho chique quem ama se cuidar, independente de ocasiões."></video></figure>
+      <figure class="loop"><video muted loop playsinline preload="none" poster="assets/img/aulas/loop-Da25imqCXqk.webp" data-src="assets/video/loop-Da25imqCXqk.mp4" aria-label="Vídeo curto, sem som: a Dra. Mirian maquiada, com a frase: sua pele do futuro está nas escolhas que você faz hoje."></video></figure>
+    </div>
+  </section>
+
+  <!-- ============================== DÚVIDAS FREQUENTES -->
+  <section class="faq tom-escuro" id="duvidas" data-atmo="duvidas" aria-labelledby="faq-titulo">
+    <div class="faq__lado">
+      <p class="rotulo">Dúvidas</p>
+      <h2 class="titulo t-ouro" id="faq-titulo" data-revela="varre">Dúvidas frequentes</h2>
+      <p class="cab__sub">Respostas gerais. Resultados individuais variam conforme as características de cada pele.</p>
+      <figure class="faq__foto moldura">
+        <img src="assets/img/mirian/mirian-caramelo-560.webp" srcset="assets/img/mirian/mirian-caramelo-560.webp 560w, assets/img/mirian/mirian-caramelo-832.webp 832w" sizes="(min-width: 900px) 30vw, 80vw" width="832" height="1000" loading="lazy" decoding="async" alt="Dra. Mirian Siqueira sorrindo, de blusa caramelo e brinco dourado, com os cabelos cacheados soltos.">
+      </figure>
+    </div>
+    <div class="faq__lista" data-faq>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-1"><span>Preciso de avaliação antes de fazer um procedimento?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-1" hidden><div><p>Sim. Cada pele é única, e é a consulta que define o protocolo ideal para você. Aqui não existe protocolo padrão: existe planejamento personalizado.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-2"><span>O que é gerenciamento de pele?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-2" hidden><div><p>É um plano personalizado e contínuo, com procedimentos, skincare e fotoproteção, acompanhando a evolução da sua pele ao longo do ano. É cuidar hoje pensando na pele que você quer ter amanhã.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-3"><span>Microagulhamento dói? É seguro?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-3" hidden><div><p>É um procedimento minimamente invasivo, realizado por profissional habilitada e com protocolo individualizado. O preparo da pele e os cuidados depois fazem parte do tratamento.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-4"><span>Em quanto tempo vejo resultado no tratamento capilar?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-4" hidden><div><p>Os resultados costumam aparecer a partir da segunda sessão, variando de pessoa para pessoa e conforme a causa da queda.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-5"><span>Emagreci e meu rosto ficou flácido. Tem tratamento?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-5" hidden><div><p>Sim. Bioestimuladores de colágeno e outros protocolos ajudam a devolver firmeza e qualidade à pele, inclusive para quem emagreceu com as canetas emagrecedoras. A indicação é feita na avaliação.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-6"><span>De quanto em quanto tempo devo fazer limpeza de pele?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-6" hidden><div><p>Pele oleosa ou acneica, a cada 30 dias. Pele mista, a cada 45 dias. Pele seca ou sensível, a cada 60 dias.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-7"><span>Melasma tem cura?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-7" hidden><div><p>O melasma é uma condição crônica, mas tem controle com tratamento individualizado e fotoproteção diária. O objetivo é controlar a pigmentação e evitar que ela volte.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-8"><span>Onde fica o consultório?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-8" hidden><div><p>Na Av. Getúlio Vargas, 188, Sala 101, no Centro de Manaus (AM). O mapa está logo abaixo.</p></div></div>
+      </div>
+      <div class="faq__item">
+        <h3><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-9"><span>Como agendo?</span><i class="faq__mais" aria-hidden="true"></i></button></h3>
+        <div class="faq__resp" id="faq-9" hidden><div><p>Pelo <a data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (92) 98430-9088</a> ou pelo direct do <a href="https://www.instagram.com/miriansiqueira_biomedica" target="_blank" rel="noopener">Instagram</a>.</p></div></div>
+      </div>
+    </div>
+    <aside class="faq__dica vidro" aria-labelledby="dica-titulo">
+      <p class="rotulo">Cuidados em casa</p>
+      <h3 class="faq__dica-t" id="dica-titulo">Pele bonita não é sorte, é tratamento!</h3>
+      <ul class="faq__dica-lista">
+        <li><span class="faq__dica-i" data-glifo="sol"></span>Protetor solar todos os dias</li>
+        <li><span class="faq__dica-i" data-glifo="hidratar"></span>Pele hidratada, de dentro para fora</li>
+        <li><span class="faq__dica-i" data-glifo="rotina"></span>Rotina em casa orientada para a sua pele</li>
+        <li><span class="faq__dica-i" data-glifo="agenda"></span>Constância nos retornos</li>
+      </ul>
+      <p class="faq__dica-frase">Resultados individuais variam conforme as características de cada pele.</p>
+    </aside>
+  </section>
+
+  <!-- ============================== LOCALIZAÇÃO -->
+  <section class="local tom-escuro" id="localizacao" data-atmo="local" aria-labelledby="local-titulo">
+    <div class="local__texto">
+      <p class="rotulo">Localização</p>
+      <h2 class="titulo t-ouro" id="local-titulo" data-revela="varre">Onde atendo</h2>
+      <p class="cab__sub">Atendimento com hora marcada. Agende pelo WhatsApp.</p>
+      <ul class="local__lista">
+        <li><span>Av. Getúlio Vargas, 188</span><small>Sala 101 · Centro · Manaus, AM</small></li>
+      </ul>
+      <div class="local__ctas">
+        <a class="btn btn--luz" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg><span class="btn__t" data-t="Agendar avaliação">Agendar avaliação</span></a>
+        <a class="btn btn--linha" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Get%C3%BAlio%20Vargas%2C%20188%2C%20Centro%2C%20Manaus%2C%20AM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><span class="btn__t" data-t="Abrir no Google Maps">Abrir no Google Maps</span></a>
+      </div>
+    </div>
+    <figure class="local__mapa moldura">
+      <iframe title="Mapa: Av. Getúlio Vargas, 188, Centro, Manaus" src="https://www.google.com/maps?q=Av.%20Get%C3%BAlio%20Vargas%2C%20188%2C%20Centro%2C%20Manaus%2C%20AM&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </figure>
+  </section>
+
+  <!-- ============================== CONVITE FINAL -->
+  <section class="contato tom-escuro" id="contato" data-atmo="crepusculo" aria-labelledby="contato-titulo">
+    <div class="aura aura--escura" aria-hidden="true"><i class="aura__a"></i><i class="aura__b"></i><i class="aura__c"></i></div>
+    <svg class="contato__mono" aria-hidden="true"><use href="#ms-borboleta"/></svg>
+    <h2 class="contato__titulo t-ouro" id="contato-titulo" data-revela="foco">A sua melhor versão começa com uma decisão.</h2>
+    <p class="contato__sub">Conte o que você deseja e agende a sua avaliação com a Dra. Mirian pelo WhatsApp.</p>
+    <div class="contato__ctas">
+      <a class="btn btn--luz" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg><span class="btn__t" data-t="Agendar avaliação">Agendar avaliação</span></a>
+      <a class="btn btn--vidro" href="https://www.instagram.com/miriansiqueira_biomedica" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg><span class="btn__t" data-t="Conhecer o Instagram">Conhecer o Instagram</span></a>
+    </div>
+    <p class="contato__fone">WhatsApp (92) 98430-9088 · <a href="https://www.instagram.com/miriansiqueira_biomedica" target="_blank" rel="noopener">@miriansiqueira_biomedica</a></p>
+  </section>
+</main>
+
+<footer class="rodape tom-escuro" data-atmo="rodape">
+  <div class="rodape__marca">
+    <svg class="rodape__mono" aria-hidden="true"><use href="#ms-borboleta"/></svg>
+    <p class="rodape__nome"><span class="rodape__n1">Dra. Mirian Siqueira</span> <span class="rodape__n2">Biomédica Esteta</span></p>
+    <p class="rodape__legal" data-legal>Biomédica Esteta · CRBM-AM 10815</p>
+  </div>
+  <nav class="rodape__nav" aria-label="Rodapé">
+    <a href="#sobre">Sobre</a><a href="#procedimentos">Procedimentos</a><a href="#capilar">Queda capilar</a>
+    <a href="#resultados">Resultados</a><a href="#conteudo-video">Aprenda com a Dra.</a><a href="#duvidas">Dúvidas</a><a href="privacidade.html">Privacidade</a>
+  </nav>
+  <div class="rodape__contato">
+    <a data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whats"/></svg>(92) 98430-9088</a>
+    <a href="https://www.instagram.com/miriansiqueira_biomedica" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@miriansiqueira_biomedica</a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Get%C3%BAlio%20Vargas%2C%20188%2C%20Centro%2C%20Manaus%2C%20AM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Av. Getúlio Vargas, 188, Sala 101, Manaus</a>
+  </div>
+  <div class="rodape__fim">
+    <p class="rodape__nota">As informações deste site são educativas e não substituem a avaliação presencial. Resultados individuais variam conforme as características de cada pele. © <span data-ano>2026</span> Dra. Mirian Siqueira. Site desenvolvido por Fael Developer.</p>
+    <button class="rodape__mov" type="button" data-movimento aria-pressed="false">Pausar animações</button>
+  </div>
+</footer>
+
+<a class="fab" data-wa="padrao" href="https://wa.me/5592984309088?text=Ol%C3%A1%2C%20Dra.%20Mirian!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp"><svg aria-hidden="true"><use href="#i-whats"/></svg><span>Agendar</span></a>
+
+<script src="assets/js/config.js?v=8bf2698e4e"></script>
+<script src="assets/js/data/procedimentos.js?v=031fe967f2"></script>
+<script src="assets/js/vendor/gsap.min.js?v=b2cff38588" defer></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js?v=c07f287653" defer></script>
+<script src="assets/js/vendor/SplitText.min.js?v=ac0878d9c0" defer></script>
+<script src="assets/js/atmosfera.js?v=fb6afac88b" defer></script>
+<script src="assets/js/app.js?v=72b4b6b4e4" defer></script>
+<script src="assets/js/seringa.js?v=c7244241cd" defer></script>
+<script src="assets/js/midia.js?v=ca0f1dd1dd" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Dra. Mirian Siqueira | Biomédica Esteta",
+  "short_name": "Dra. Mirian",
+  "description": "Cuidando da sua beleza de dentro para fora! Biomédica esteta em Manaus.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#170D09",
+  "theme_color": "#170D09",
+  "icons": [
+    { "src": "assets/img/brand/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/brand/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/brand/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
